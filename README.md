@@ -1,5 +1,10 @@
 # SEFI-Voxel
 
+**SEFI Research — Scientific Engineering and Field Integration**
+
+Broad scientific and engineering research spanning computational physics, photonics, quantum information, scientific software, and applied engineering. The original Single Entity Field Interpretation is a specific research hypothesis within this broader program; its historical terminology and mathematical definitions are retained.
+
+
 Voxel and phase-control research by Jason Duran Dutton, SEFI Research Program.
 
 This repository brings together existing SEFI-PY prototypes and the original **Voxel Realization** design documents. It is a research starting point. The documents' physical proposals are author hypotheses; this repository does not demonstrate a working physical voxel device, material synthesis, or experimental validation.
